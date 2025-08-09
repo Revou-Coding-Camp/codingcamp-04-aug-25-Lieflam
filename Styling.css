@@ -1,0 +1,13 @@
+body {
+    height: 100vh;
+    place-content: center;
+    background: linear-gradient( #f1fc16 0%, #00fff2 100%)
+}
+
+.container {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 60px 30px;
+    max-width: 500px;
+    margin: auto;
+}
